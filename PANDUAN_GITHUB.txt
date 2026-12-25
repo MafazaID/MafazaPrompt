@@ -1,0 +1,18 @@
+PANDUAN HOSTING MAFAZAPROMPT KE GITHUB PAGES
+=============================================
+
+Isi paket:
+- Seluruh kode sumber aplikasi MafazaPrompt (React + Vite + Tailwind)
+- public/assets/aistudio/Mafaza_GP_590f178d.png (logo transparan)
+- deploy-github.bat (script bantu upload ke GitHub untuk Windows)
+- .github/workflows/deploy.yml (otomatis build & publish ke GitHub Pages)
+
+Langkah di Windows:
+1. Ekstrak ZIP dengan Extract All.
+2. Klik dua kali deploy-github.bat.
+3. Login GitHub di browser saat diminta, dan setujui jendela pemasangan jika muncul.
+
+Catatan:
+- Alamat untuk pratinjau link WhatsApp diisi otomatis saat deploy.
+- Cadangkan prompt secara berkala lewat tombol "Ekspor cadangan".
+- File node_modules, dist, dan *.zip otomatis diabaikan oleh .gitignore.

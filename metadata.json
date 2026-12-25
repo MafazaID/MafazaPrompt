@@ -1,0 +1,6 @@
+{
+  "name": "MafazaPrompt",
+  "description": "Penyimpanan prompt video edukasi di browser, dengan token konfirmasi serta ekspor dan impor cadangan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
