@@ -1,0 +1,25 @@
+PANDUAN HOSTING MAFAZAPROMPT KE GITHUB PAGES
+=============================================
+
+Isi paket:
+- Seluruh kode sumber aplikasi MafazaPrompt (React + Vite + Tailwind)
+- public/assets/aistudio/Mafaza_GP_590f178d.png (logo transparan)
+- deploy-github.bat (script bantu upload ke GitHub untuk Windows)
+- .github/workflows/deploy.yml (otomatis build & publish ke GitHub Pages)
+
+Langkah mudah di Windows:
+1. Ekstrak file MafazaPrompt.zip ke satu folder (mis. D:\MafazaPrompt).
+2. Pastikan Git sudah terpasang di komputer (https://git-scm.com/download/win).
+3. Buat repositori kosong baru di https://github.com/new (sebaiknya tanpa centang README, pilih Public).
+4. Salin URL repositori Anda, contoh:
+   https://github.com/username/mafaza-prompt.git
+5. Klik dua kali file deploy-github.bat lalu ikuti instruksi di layar.
+6. Setelah selesai diunggah, buka repositori GitHub Anda:
+   Settings -> Pages -> Build and deployment -> Source: pilih "GitHub Actions", lalu di tab Actions klik "Re-run all jobs".
+7. Tunggu proses di tab Actions hingga berstatus hijau (sekitar 1-2 menit).
+   Website Anda akan aktif di URL yang tertera pada Settings -> Pages.
+
+Catatan:
+- Alamat untuk pratinjau link WhatsApp diisi otomatis saat deploy.
+- Cadangkan prompt secara berkala lewat tombol "Ekspor cadangan".
+- File node_modules, dist, dan *.zip otomatis diabaikan oleh .gitignore.
